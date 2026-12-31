@@ -1,0 +1,8 @@
+# Rice Goddess's Rice Trick (白饭女神的饭诡) Total Conversion Mod v2.0 - SHA-256 Checksums
+
+ccaec80760b49e55edb2c5f7b833f9225918b2f97d94e12ba1d808115d3da211  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/z_RiceTableware_P.pak
+7744a9a6e69725311fdbd2e3d9600642e55cb7391fb9ecbc121c2f8d01d76a12  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/z_RiceTableware_P.ucas
+e3cdd9064f3a39b2f10d1da76b2e16ba8586cafd741d3caf90885223639561e4  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/z_RiceTableware_P.utoc
+02b1a07f6b9efbb086ad80f181413b17cd085c6457e4f2e6050bc1c847d8e55b  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/zzz_FamSwap_P.pak
+e56609c015cfb8b2b2e2f88db16627c0a18c4f332b72421969d41cca06bec258  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/zzz_FamSwap_P.ucas
+d831d734a734527c5ea3a8e57161ac66d935c3175c0d517b95ef41131afda6dd  PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/zzz_FamSwap_P.utoc
